@@ -34,9 +34,9 @@ python run_training.py --test
 2. For 50Hz control frequency, config is `head_and_hand_local_29_50hz.py` haven't tested sim2real
 
 ## Contribution
-1. (Pei Xu)[https://pei-xu.github.io/] built the foundation of this repo, please checkout original repo (ICCGAN)[https://github.com/xupei0610/CompositeMotion]
-2. (Zi-Ang Cao)[https://zi-ang-cao.github.io/] and (Sirui Chen)[https://ericcsr.github.io] make this repository sim2real ready
-3. (Yanjie Ze)[https://yanjieze.com/] Provide useful suggestions on parameter setting and reward tuning
+1. [Pei Xu](https://pei-xu.github.io/) built the foundation of this repo, please checkout original repo [ICCGAN](https://github.com/xupei0610/CompositeMotion)
+2. [Zi-Ang Cao](https://zi-ang-cao.github.io/) and [Sirui Chen](https://ericcsr.github.io) make this repository sim2real ready
+3. [Yanjie Ze](https://yanjieze.com/) Provide useful suggestions on parameter setting and reward tuning
 
 ## Citation
 ```
